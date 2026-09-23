@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Nilansh Agarwal</title>
+  <meta name="description" content="Data science & engineering projects by Nilansh Agarwal — Paytm anomaly detection, Email Intelligence, BCG churn analysis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div class="loader" aria-hidden="true"><div class="loader__text"><span>N</span><span>A.</span></div></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor__dot" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Home">
+        <div class="nav__monogram">NA</div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">Nilansh Agarwal</span>
+          <span class="nav__logo-title">Product Manager</span>
+        </div>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="experience.html" class="nav__link">Experience</a>
+        <a href="projects.html" class="nav__link">Projects</a>
+        <a href="products.html" class="nav__link">Products</a>
+        <a href="skills.html" class="nav__link">Skills</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <a href="contact.html" class="nav__cta">
+        Let's Connect
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+      </a>
+      <button class="nav__hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav__mobile-menu" aria-hidden="true">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="experience.html" class="nav__link">Experience</a>
+    <a href="projects.html" class="nav__link">Projects</a>
+    <a href="products.html" class="nav__link">Products</a>
+    <a href="skills.html" class="nav__link">Skills</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </div>
+
+  <main>
+    <!-- Page Header -->
+    <section class="panel panel--dark panel--auto" style="padding-top: calc(var(--nav-height) + var(--space-4xl)); padding-bottom: var(--space-3xl);">
+      <div class="container">
+        <p class="eyebrow reveal">Projects</p>
+        <h1 class="heading-lg reveal" style="margin-top: var(--space-md);">DATA-DRIVEN<br>SOLUTIONS</h1>
+      </div>
+    </section>
+
+    <!-- Project 01: Paytm -->
+    <section class="panel panel--light panel--auto" style="padding: var(--space-5xl) 0;" id="paytm">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow reveal">01 — Data Science</p>
+        </div>
+        <div class="case-study">
+          <div class="case-study__info reveal">
+            <span class="case-study__number">01</span>
+            <h2 class="heading-md">PAYTM FINANCIAL STATEMENT ANOMALY DETECTION</h2>
+            <p class="case-study__role">
+              Built a 95.3% accuracy anomaly detection framework using Isolation Forest, Local Outlier Factor, and SVM risk scoring on Paytm's financial statements. Identified patterns indicating potential fraud with ₹50–100Cr estimated annual savings opportunity and 60% less manual review time.
+            </p>
+            <div class="case-study__stats" data-stagger>
+              <div class="reveal">
+                <span class="case-study__stat-value" data-count="95.3" data-suffix="%">0</span>
+                <p class="case-study__stat-desc">Model Accuracy</p>
+              </div>
+              <div class="reveal">
+                <span class="case-study__stat-value">₹50-100Cr</span>
+                <p class="case-study__stat-desc">Est. Annual Savings</p>
+              </div>
+              <div class="reveal">
+                <span class="case-study__stat-value" data-count="60" data-suffix="%">0</span>
+                <p class="case-study__stat-desc">Less Manual Review</p>
+              </div>
+            </div>
+            <div class="chips-row">
+              <span class="chip">Isolation Forest</span>
+              <span class="chip">LOF</span>
+              <span class="chip">SVM</span>
+              <span class="chip">Python</span>
+              <span class="chip">Pandas</span>
+            </div>
+            <a href="https://github.com/agarwalcodenilansh/Paytm-Financial-Statement-Anomaly-Detection" target="_blank" rel="noopener noreferrer" class="btn btn--dark" style="align-self: flex-start;">
+              View Code on GitHub
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+          <div class="case-study__visual reveal-right">
+            <div style="width:100%; aspect-ratio:4/3; background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); border-radius: 12px; display:flex; align-items:center; justify-content:center; padding: 2rem;">
+              <div style="text-align: center;">
+                <p style="font-family: var(--font-display); font-size: 3rem; color: var(--color-white);">95.3%</p>
+                <p style="font-size: 0.8rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.1em;">Anomaly Detection Accuracy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project 02: Email Intelligence -->
+    <section class="panel panel--dark panel--auto" style="padding: var(--space-5xl) 0;" id="email">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow reveal">02 — AI / Chrome Extension</p>
+        </div>
+        <div class="case-study case-study--reverse">
+          <div class="case-study__info reveal">
+            <span class="case-study__number">02</span>
+            <h2 class="heading-md">EMAIL INTELLIGENCE &amp; CAMPAIGN ANALYTICS PLATFORM</h2>
+            <p class="case-study__role">
+              AI-assisted Chrome Extension (JavaScript, HTML, CSS, GCP) that tracks email opens, clicks, and engagement in real time. Built automated dashboards for campaign performance analytics, reducing reporting costs by 70% compared to commercial tools.
+            </p>
+            <div class="case-study__stats" data-stagger>
+              <div class="reveal">
+                <span class="case-study__stat-value" data-count="70" data-suffix="%">0</span>
+                <p class="case-study__stat-desc">Lower Reporting Cost</p>
+              </div>
+              <div class="reveal">
+                <span class="case-study__stat-value">Real-Time</span>
+                <p class="case-study__stat-desc">Engagement Tracking</p>
+              </div>
+            </div>
+            <div class="chips-row">
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML/CSS</span>
+              <span class="chip">GCP</span>
+              <span class="chip">Chrome Extension</span>
+              <span class="chip">Analytics</span>
+            </div>
+          </div>
+          <div class="case-study__visual reveal-left">
+            <div style="width:100%; aspect-ratio:4/3; background: linear-gradient(135deg, #1a1a1a, #2d2d2d, #404040); border-radius: 12px; display:flex; align-items:center; justify-content:center; padding: 2rem;">
+              <div style="text-align: center;">
+                <p style="font-family: var(--font-display); font-size: 2rem; color: var(--color-white);">EMAIL<br>INTELLIGENCE</p>
+                <p style="font-size: 0.8rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.5rem;">AI-Powered Analytics</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project 03: BCG -->
+    <section class="panel panel--light panel--auto" style="padding: var(--space-5xl) 0;" id="bcg">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow reveal">03 — Data Science Simulation</p>
+        </div>
+        <div class="case-study">
+          <div class="case-study__info reveal">
+            <span class="case-study__number">03</span>
+            <h2 class="heading-md">BCG DATA SCIENCE JOB SIMULATION — CUSTOMER CHURN</h2>
+            <p class="case-study__role">
+              CRISP-DM + RFM segmentation on 50K+ record telecom dataset. Built a Random Forest model (GridSearchCV) achieving 82% accuracy and 0.76 F1 score. Created SHAP-powered dashboard projecting $2.1M savings via 15% customer retention improvement.
+            </p>
+            <div class="case-study__stats" data-stagger>
+              <div class="reveal">
+                <span class="case-study__stat-value" data-count="82" data-suffix="%">0</span>
+                <p class="case-study__stat-desc">Model Accuracy</p>
+              </div>
+              <div class="reveal">
+                <span class="case-study__stat-value">$2.1M</span>
+                <p class="case-study__stat-desc">Projected Savings</p>
+              </div>
+              <div class="reveal">
+                <span class="case-study__stat-value" data-count="50" data-suffix="K+">0</span>
+                <p class="case-study__stat-desc">Records Analyzed</p>
+              </div>
+              <div class="reveal">
+                <span class="case-study__stat-value">0.76</span>
+                <p class="case-study__stat-desc">F1 Score</p>
+              </div>
+            </div>
+            <div class="chips-row">
+              <span class="chip">Random Forest</span>
+              <span class="chip">SHAP</span>
+              <span class="chip">CRISP-DM</span>
+              <span class="chip">RFM</span>
+              <span class="chip">GridSearchCV</span>
+            </div>
+            <a href="https://github.com/agarwalcodenilansh/BCGX_nilansh_dataproject" target="_blank" rel="noopener noreferrer" class="btn btn--dark" style="align-self: flex-start;">
+              View Code on GitHub
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+          <div class="case-study__visual reveal-right">
+            <div style="width:100%; aspect-ratio:4/3; background: linear-gradient(135deg, #0d1117, #161b22, #21262d); border-radius: 12px; display:flex; align-items:center; justify-content:center; padding: 2rem;">
+              <div style="text-align: center;">
+                <p style="font-family: var(--font-display); font-size: 3rem; color: var(--color-white);">82%</p>
+                <p style="font-size: 0.8rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.1em;">Churn Prediction Accuracy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Card -->
+    <section class="panel panel--dark panel--auto" style="padding: var(--space-5xl) 0;">
+      <div class="container">
+        <a href="https://github.com/agarwalcodenilansh" target="_blank" rel="noopener noreferrer" class="github-card reveal">
+          <div class="github-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          </div>
+          <h3 class="github-card__title">See All 27+ Repositories →</h3>
+          <p class="github-card__desc">Explore my full portfolio of code on GitHub — from ML models to full-stack apps.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo" aria-label="Home">
+            <div class="nav__monogram">NA</div>
+            <div class="nav__logo-text">
+              <span class="nav__logo-name">Nilansh Agarwal</span>
+              <span class="nav__logo-title">Product Manager</span>
+            </div>
+          </a>
+          <p class="footer__tagline">Product Manager bridging AI/ML, data, and business strategy to build products that scale.</p>
+        </div>
+        <div>
+          <h3 class="footer__nav-title">Navigation</h3>
+          <div class="footer__nav-links">
+            <a href="index.html" class="footer__nav-link">Home</a>
+            <a href="experience.html" class="footer__nav-link">Experience</a>
+            <a href="projects.html" class="footer__nav-link">Projects</a>
+            <a href="products.html" class="footer__nav-link">Products</a>
+            <a href="skills.html" class="footer__nav-link">Skills</a>
+            <a href="contact.html" class="footer__nav-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__nav-title">Connect</h3>
+          <div class="footer__socials">
+            <a href="https://www.linkedin.com/in/nilansh-agarwal-359815253" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="https://github.com/agarwalcodenilansh" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+            <a href="mailto:nilanshagarwal2611@gmail.com" class="footer__social-link" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Nilansh Agarwal. All rights reserved.</p>
+        <p>Built with purpose. No frameworks.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
